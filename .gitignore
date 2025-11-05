@@ -1,0 +1,20 @@
+# 虚拟环境（关键！过滤 .venv）
+.venv/
+env/
+venv/
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 系统/编辑器文件
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# 日志/缓存文件
+*.log
+.pytest_cache/
+.coverage
